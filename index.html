@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura — Chase the View | Premium Personal Drone</title>
+<meta name="description" content="Aura is the premium matte black personal drone from Dublin, Ireland. 249 g. 45-minute flight time. 4K/60 HDR. Chase the View.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ======================= TOP BAR (over hero) ======================= -->
+<header class="topbar" id="topbar">
+  <a class="topbar__brand" href="#top">AURA</a>
+  <nav class="topbar__right">
+    <span class="topbar__motto">Chase the View.</span>
+    <a class="topbar__buy" href="#buy">Buy</a>
+  </nav>
+</header>
+
+<!-- ======================= HERO — SCROLL-SCRUB ======================= -->
+<section class="hero" id="top">
+  <div class="hero__media">
+    <video id="heroVideo" muted playsinline preload="auto" poster="assets/img/poster-unfold.jpg"></video>
+  </div>
+  <div class="hero__vignette"></div>
+
+  <div class="hero__content" id="heroContent">
+    <h1 class="hero__title">AURA</h1>
+    <p class="hero__tagline">Chase the View.</p>
+  </div>
+
+  <div class="hero__end" id="heroEnd">
+    <p class="hero__end-kicker">The personal drone, perfected.</p>
+    <h2 class="hero__end-title">Foldable. Fearless. 249&nbsp;g.</h2>
+    <div class="hero__end-ctas">
+      <a class="btn btn--blue" href="#buy">Buy Now</a>
+      <a class="btn btn--ghost" href="#video">Watch the film</a>
+    </div>
+  </div>
+
+  <div class="hero__scrollcue" id="scrollCue">
+    <span>Scroll</span>
+    <i></i>
+  </div>
+</section>
+
+<!-- ======================= STICKY SECONDARY NAV ======================= -->
+<nav class="subnav" id="subnav" aria-label="Section navigation">
+  <div class="subnav__inner">
+    <span class="subnav__brand">Aura</span>
+    <div class="subnav__links" id="subnavLinks">
+      <a href="#overview" class="subnav__link" data-section="overview">Overview</a>
+      <a href="#accessories" class="subnav__link" data-section="accessories">Accessories</a>
+      <a href="#compare" class="subnav__link" data-section="compare">Compare</a>
+      <a href="#specs" class="subnav__link" data-section="specs">Specs</a>
+      <a href="#video" class="subnav__link" data-section="video">Video</a>
+      <a href="#downloads" class="subnav__link" data-section="downloads">Downloads</a>
+      <a href="#faq" class="subnav__link" data-section="faq">FAQ</a>
+    </div>
+    <a class="subnav__cta" href="#buy">Buy Now</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ======================= OVERVIEW ======================= -->
+  <section class="section overview" id="overview">
+    <div class="container overview__intro">
+      <p class="kicker" data-reveal>Overview</p>
+      <h2 class="display" data-reveal>Cinema-grade.<br>Pocket-sized.</h2>
+      <p class="lede" data-reveal>Aura folds to the size of a paperback and unfolds into a flying
+      cinema camera. Engineered in Dublin. Built to chase every view worth keeping.</p>
+    </div>
+
+    <!-- Parallax stage: schematic slides behind the drone cutout -->
+    <div class="parallax" id="parallaxStage">
+      <img class="parallax__schematic" src="assets/img/schematic.png" alt="Aura internal engineering schematic" data-plx="-18">
+      <img class="parallax__drone" src="assets/img/drone-cutout.png" alt="Aura matte black drone in flight" data-plx="22">
+      <div class="parallax__copy">
+        <h3>Engineered to disappear.<br>Built to endure.</h3>
+        <p>A magnesium-alloy core wrapped in stealth matte black. Every gram audited, every surface intentional.</p>
+      </div>
+    </div>
+
+    <div class="container features">
+      <div class="feature" data-reveal>
+        <span class="feature__num">01</span>
+        <h3 class="feature__title">3-Axis Gimbal</h3>
+        <p class="feature__body">A mechanically stabilised 1″ CMOS camera that holds the horizon
+        steady through Level&nbsp;5 winds — every frame usable, every take smooth.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <span class="feature__num">02</span>
+        <h3 class="feature__title">45-Minute Flight Time</h3>
+        <p class="feature__body">An obsessively efficient powertrain and 5,200&nbsp;mAh intelligent
+        battery keep Aura airborne long after others have landed.</p>
+      </div>
+      <div class="feature" data-reveal>
+        <span class="feature__num">03</span>
+        <h3 class="feature__title">Omnidirectional Sensing</h3>
+        <p class="feature__body">Six vision sensors read the world in every direction, weaving
+        around obstacles at speed so you can fly with total confidence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Night capability — full-bleed dark reel -->
+  <section class="night">
+    <video class="night__video" id="nightVideo" src="assets/video/night-dublin.mp4" muted loop playsinline preload="metadata" poster="assets/img/poster-night.jpg"></video>
+    <div class="night__scrim"></div>
+    <div class="night__copy container">
+      <p class="kicker kicker--blue" data-reveal>Low-Light Mastery</p>
+      <h2 class="display display--light" data-reveal>See the dark. Clearly.</h2>
+      <p class="lede lede--light" data-reveal>The 1″ CMOS sensor drinks in the city after sundown.
+      Shot over Dublin's Samuel Beckett Bridge — razor-sharp, grain-free, straight off the drone.</p>
+      <div class="night__stats" data-reveal>
+        <div><strong>1″</strong><span>CMOS sensor</span></div>
+        <div><strong>f/1.7</strong><span>aperture</span></div>
+        <div><strong>12,800</strong><span>max ISO</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ACCESSORIES ======================= -->
+  <section class="section accessories" id="accessories">
+    <div class="container">
+      <p class="kicker" data-reveal>Accessories</p>
+      <h2 class="display" data-reveal>Every mission,<br>outfitted.</h2>
+    </div>
+    <div class="container acc-grid">
+      <article class="acc-card" data-reveal>
+        <div class="acc-card__media"><img src="assets/img/controller.jpg" alt="Aura Smart Controller" loading="lazy"></div>
+        <h3>Aura Smart Controller</h3>
+        <p>Built-in 1,400-nit high-bright display. Fly without your phone.</p>
+        <span class="acc-card__price">€329</span>
+      </article>
+      <article class="acc-card" data-reveal>
+        <div class="acc-card__media"><img src="assets/img/charging-hub.jpg" alt="Two-Way Charging Hub" loading="lazy"></div>
+        <h3>Two-Way Charging Hub</h3>
+        <p>Charges three batteries in sequence — or becomes a power bank.</p>
+        <span class="acc-card__price">€79</span>
+      </article>
+      <article class="acc-card" data-reveal>
+        <div class="acc-card__media"><img src="assets/img/prop-guard.jpg" alt="Stealth Propeller Guard" loading="lazy"></div>
+        <h3>Stealth Propeller Guard</h3>
+        <p>Featherweight lattice protection for indoor and close-quarter flight.</p>
+        <span class="acc-card__price">€45</span>
+      </article>
+      <article class="acc-card" data-reveal>
+        <div class="acc-card__media"><img src="assets/img/travel-case.jpg" alt="Leather Travel Case" loading="lazy"></div>
+        <h3>Leather Travel Case</h3>
+        <p>Full-grain Irish leather over a custom foam core. Ages beautifully.</p>
+        <span class="acc-card__price">€119</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ======================= COMPARE ======================= -->
+  <section class="section compare" id="compare">
+    <div class="container">
+      <p class="kicker" data-reveal>Compare</p>
+      <h2 class="display" data-reveal>Weightless on paper.<br>Heavyweight in the air.</h2>
+      <p class="lede" data-reveal>Swipe to see how Aura stacks up against the drones it was built to retire.</p>
+    </div>
+    <div class="container compare__viewport" id="compareViewport">
+      <table class="compare__table">
+        <thead>
+          <tr>
+            <th class="compare__rowlabel" scope="col"><span class="visually-hidden">Metric</span></th>
+            <th scope="col" class="compare__col compare__col--aura"><span class="compare__badge">Aura</span><em>This one</em></th>
+            <th scope="col" class="compare__col">Skyline S2 Pro</th>
+            <th scope="col" class="compare__col">Nimbus Air 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th class="compare__rowlabel" scope="row">Takeoff weight</th>
+            <td class="is-best"><strong>249 g</strong><span class="bar"><i style="--w:100%"></i></span></td>
+            <td><strong>355 g</strong><span class="bar"><i style="--w:70%"></i></span></td>
+            <td><strong>720 g</strong><span class="bar"><i style="--w:35%"></i></span></td>
+          </tr>
+          <tr>
+            <th class="compare__rowlabel" scope="row">Max range</th>
+            <td class="is-best"><strong>20 km</strong><span class="bar"><i style="--w:100%"></i></span></td>
+            <td><strong>15 km</strong><span class="bar"><i style="--w:75%"></i></span></td>
+            <td><strong>12 km</strong><span class="bar"><i style="--w:60%"></i></span></td>
+          </tr>
+          <tr>
+            <th class="compare__rowlabel" scope="row">Wind resistance</th>
+            <td class="is-best"><strong>Level 5</strong><span class="bar"><i style="--w:100%"></i></span></td>
+            <td><strong>Level 5</strong><span class="bar"><i style="--w:100%"></i></span></td>
+            <td><strong>Level 4</strong><span class="bar"><i style="--w:80%"></i></span></td>
+          </tr>
+          <tr>
+            <th class="compare__rowlabel" scope="row">Video capture</th>
+            <td class="is-best"><strong>4K/60 fps HDR</strong><span class="bar"><i style="--w:100%"></i></span></td>
+            <td><strong>4K/30 fps</strong><span class="bar"><i style="--w:65%"></i></span></td>
+            <td><strong>2.7K/30 fps</strong><span class="bar"><i style="--w:45%"></i></span></td>
+          </tr>
+          <tr>
+            <th class="compare__rowlabel" scope="row">Max flight time</th>
+            <td class="is-best"><strong>45 min</strong><span class="bar"><i style="--w:100%"></i></span></td>
+            <td><strong>34 min</strong><span class="bar"><i style="--w:76%"></i></span></td>
+            <td><strong>31 min</strong><span class="bar"><i style="--w:69%"></i></span></td>
+          </tr>
+          <tr>
+            <th class="compare__rowlabel" scope="row">Obstacle sensing</th>
+            <td class="is-best"><strong>Omnidirectional</strong></td>
+            <td><strong>Tri-directional</strong></td>
+            <td><strong>Forward only</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ======================= SPECS — BENTO ======================= -->
+  <section class="section specs" id="specs">
+    <div class="container">
+      <p class="kicker" data-reveal>Specs</p>
+      <h2 class="display" data-reveal>The numbers,<br>without the noise.</h2>
+    </div>
+    <div class="container bento">
+      <div class="bento__cell bento__cell--hero" data-reveal>
+        <img src="assets/img/aura-studio.jpg" alt="Aura drone studio detail" loading="lazy">
+      </div>
+      <div class="bento__cell" data-reveal>
+        <span class="bento__label">Aircraft weight</span>
+        <strong class="bento__value">249<em>g</em></strong>
+        <p>Under the 250 g regulatory line — fly nearly anywhere.</p>
+      </div>
+      <div class="bento__cell" data-reveal>
+        <span class="bento__label">Camera sensor</span>
+        <strong class="bento__value">1<em>″ CMOS</em></strong>
+        <p>20 MP stills · 4K/60 fps HDR video · 10-bit D-Log M.</p>
+      </div>
+      <div class="bento__cell" data-reveal>
+        <span class="bento__label">Battery capacity</span>
+        <strong class="bento__value">5,200<em>mAh</em></strong>
+        <p>Up to 45 minutes aloft on a single intelligent battery.</p>
+      </div>
+      <div class="bento__cell" data-reveal>
+        <span class="bento__label">Transmission</span>
+        <strong class="bento__value">20<em>km</em></strong>
+        <p>AuraLink O4 — crystal 1080p/60 live feed to the controller.</p>
+      </div>
+      <div class="bento__cell" data-reveal>
+        <span class="bento__label">Top speed</span>
+        <strong class="bento__value">21<em>m/s</em></strong>
+        <p>Sport mode, Level 5 wind resistance included.</p>
+      </div>
+      <div class="bento__cell" data-reveal>
+        <span class="bento__label">Internal storage</span>
+        <strong class="bento__value">128<em>GB</em></strong>
+        <p>Plus microSD to 1 TB for long expedition days.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= VIDEO — CINEMATIC GRID ======================= -->
+  <section class="section video-sec" id="video">
+    <div class="container">
+      <p class="kicker kicker--blue" data-reveal>Video</p>
+      <h2 class="display display--light" data-reveal>Shot on Aura.</h2>
+      <p class="lede lede--light" data-reveal>Straight from the gimbal — no colour grade, no crop. Tap any frame for the full-screen theatre.</p>
+    </div>
+    <div class="container reel-grid">
+      <button class="reel" data-video="assets/video/flight-wicklow.mp4" data-reveal>
+        <video src="assets/video/flight-wicklow.mp4" muted loop playsinline preload="metadata" poster="assets/img/poster-flight.jpg"></video>
+        <span class="reel__meta"><strong>Wicklow at dusk</strong><span>4K/60 · D-Log M</span></span>
+        <span class="reel__play" aria-hidden="true">▶</span>
+      </button>
+      <button class="reel" data-video="assets/video/night-dublin.mp4" data-reveal>
+        <video src="assets/video/night-dublin.mp4" muted loop playsinline preload="metadata" poster="assets/img/poster-night.jpg"></video>
+        <span class="reel__meta"><strong>Beckett Bridge, midnight</strong><span>4K/60 · ISO 6400</span></span>
+        <span class="reel__play" aria-hidden="true">▶</span>
+      </button>
+      <button class="reel" data-video="assets/video/hero-unfold.mp4" data-reveal>
+        <video src="assets/video/hero-unfold.mp4" muted loop playsinline preload="metadata" poster="assets/img/poster-unfold.jpg"></video>
+        <span class="reel__meta"><strong>First light launch</strong><span>Macro · 120 fps</span></span>
+        <span class="reel__play" aria-hidden="true">▶</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ======================= DOWNLOADS ======================= -->
+  <section class="section downloads" id="downloads">
+    <div class="container">
+      <p class="kicker" data-reveal>Downloads</p>
+      <h2 class="display" data-reveal>Everything else<br>you'll need.</h2>
+      <ul class="dl-list">
+        <li data-reveal>
+          <a href="#" class="dl-row" onclick="return false;">
+            <span class="dl-row__name">Aura Fly Companion App</span>
+            <span class="dl-row__meta">iOS / Android</span>
+            <span class="dl-row__arrow">→</span>
+          </a>
+        </li>
+        <li data-reveal>
+          <a href="#" class="dl-row" onclick="return false;">
+            <span class="dl-row__name">User Manual</span>
+            <span class="dl-row__meta">PDF · 8.4 MB · EN/GA</span>
+            <span class="dl-row__arrow">→</span>
+          </a>
+        </li>
+        <li data-reveal>
+          <a href="#" class="dl-row" onclick="return false;">
+            <span class="dl-row__name">Firmware v1.2.0</span>
+            <span class="dl-row__meta">Released June 2026 · Release notes</span>
+            <span class="dl-row__arrow">→</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section faq" id="faq">
+    <div class="container container--narrow">
+      <p class="kicker" data-reveal>FAQ</p>
+      <h2 class="display" data-reveal>Asked, answered.</h2>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-item__q" aria-expanded="false">
+          Why does the 249 g weight matter for travel?
+          <span class="faq-item__icon"></span>
+        </button>
+        <div class="faq-item__a"><div>
+          <p>Aura sits under the 250 g threshold in the EU (C0 class), Ireland, the UK and many
+          other jurisdictions — meaning no operator competency exam for most open-category flying,
+          fewer registration hurdles, and freedom to fly in more places. You still register once
+          as an operator with the IAA and follow local rules, but the sub-250 g class is the
+          lightest-touch category in modern aviation law.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-item__q" aria-expanded="false">
+          How do I keep the intelligent battery healthy?
+          <span class="faq-item__icon"></span>
+        </button>
+        <div class="faq-item__a"><div>
+          <p>Store batteries at 40–60% charge if you won't fly for a week or more — Aura batteries
+          self-discharge to storage level automatically after ten days. Avoid charging below 5 °C,
+          let packs cool before recharging after flight, and give each battery a full cycle every
+          two months. The Two-Way Charging Hub handles the sequencing for you.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-item__q" aria-expanded="false">
+          What does Aura Care+ cover?
+          <span class="faq-item__icon"></span>
+        </button>
+        <div class="faq-item__a"><div>
+          <p>Aura Care+ extends your two-year EU warranty with accidental damage protection: up to
+          two replacement units per year (water landings included), express advance shipping from
+          our Dublin service centre, and one free propeller-and-guard refresh annually. Flyaway
+          coverage is included when Find My Drone was active.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-item__q" aria-expanded="false">
+          Where am I allowed to fly in Ireland and the EU?
+          <span class="faq-item__icon"></span>
+        </button>
+        <div class="faq-item__a"><div>
+          <p>In the open A1 subcategory you may fly over people incidentally (never over crowds),
+          keep visual line of sight, and stay under 120 m. Check the IAA's interactive map for
+          geo-zones around airports like Dublin and Weston before takeoff — the Aura Fly app
+          overlays these zones live and warns you before you arm the motors.</p>
+        </div></div>
+      </div>
+
+      <div class="faq-item" data-reveal>
+        <button class="faq-item__q" aria-expanded="false">
+          Can Aura really return home on its own?
+          <span class="faq-item__icon"></span>
+        </button>
+        <div class="faq-item__a"><div>
+          <p>Yes. If the link drops or the battery reaches its computed return threshold, Aura
+          climbs to a safe altitude, plans a route around known obstacles with its omnidirectional
+          sensors, and lands within centimetres of its recorded home point using vision
+          positioning — even without GPS.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= BUY NOW ======================= -->
+  <section class="buy" id="buy">
+    <div class="buy__media">
+      <img src="assets/img/buy-package.jpg" alt="Aura drone resting on its leather carrying case">
+      <div class="buy__media-caption">Aura · engineered in Dublin</div>
+    </div>
+    <div class="buy__panel">
+      <p class="kicker">Buy</p>
+      <h2 class="display display--tight">Your view is<br>waiting.</h2>
+      <p class="buy__ship">Free 2-day delivery across Ireland &amp; the EU. 30-day returns.</p>
+
+      <div class="tiers" id="tiers">
+        <label class="tier is-selected">
+          <input type="radio" name="tier" value="standard" checked>
+          <span class="tier__head">
+            <span class="tier__name">Aura Standard</span>
+            <span class="tier__price">€879</span>
+          </span>
+          <span class="tier__desc">Aura aircraft · one intelligent battery · RC-N3 controller · 31-minute real-world kit.</span>
+        </label>
+        <label class="tier">
+          <input type="radio" name="tier" value="combo">
+          <span class="tier__head">
+            <span class="tier__name">Aura Fly More Combo</span>
+            <span class="tier__price">€1,159</span>
+          </span>
+          <span class="tier__desc">Everything in Standard, plus two extra batteries, Two-Way Charging Hub, spare props and the Leather Travel Case.</span>
+          <span class="tier__tag">Most popular</span>
+        </label>
+      </div>
+
+      <button class="btn btn--blue btn--huge" id="buyBtn">Buy Now — €879</button>
+      <p class="buy__fine">Or from €36.62/mo with 0% financing. VAT included.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <span class="footer__brand">AURA</span>
+      <p class="footer__motto">Chase the View.</p>
+    </div>
+    <div class="footer__cols">
+      <div>
+        <h4>Company</h4>
+        <a href="#overview">About Aura</a>
+        <a href="#video">Shot on Aura</a>
+        <a href="#downloads">Support</a>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <p>Aura Aerial Ltd<br>The Boat House, Grand Canal Dock<br>Dublin 2, Ireland</p>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__legal">
+    <span>© 2026 Aura Aerial Ltd. All rights reserved.</span>
+    <span>Fly responsibly. Know your local regulations.</span>
+  </div>
+</footer>
+
+<!-- ======================= THEATER MODAL ======================= -->
+<div class="theater" id="theater" hidden>
+  <div class="theater__backdrop" data-close></div>
+  <div class="theater__stage">
+    <button class="theater__close" data-close aria-label="Close theatre">✕</button>
+    <video id="theaterVideo" controls playsinline></video>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
